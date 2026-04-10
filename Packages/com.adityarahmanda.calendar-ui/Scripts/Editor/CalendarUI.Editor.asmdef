@@ -1,0 +1,18 @@
+{
+    "name": "CalendarUI.Editor",
+    "rootNamespace": "CalendarUI.Editor",
+    "references": [
+        "CalendarUI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

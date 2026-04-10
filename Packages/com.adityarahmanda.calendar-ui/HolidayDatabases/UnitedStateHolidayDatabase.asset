@@ -1,0 +1,591 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa2c7811ba914afea35c75d75782da55, type: 3}
+  m_Name: UnitedStateHolidayDatabase
+  m_EditorClassIdentifier: LZY.Calendar::LZY.Calendar.Holiday
+  googleClientId: 
+  googleClientSecret: 
+  selectedHolidayCalendarId: 226
+  holidayCalendarId: en.usa.official#holiday@group.v.calendar.google.com
+  holidayDataList:
+  - summary: Martin Luther King Jr. Day
+    day: 18
+    month: 1
+    year: 2021
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2021
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2021
+  - summary: Christmas Day (substitute)
+    day: 24
+    month: 12
+    year: 2021
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2021
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2022
+  - summary: Martin Luther King Jr. Day
+    day: 17
+    month: 1
+    year: 2022
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2022
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2022
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2022
+  - summary: Christmas Day (substitute)
+    day: 26
+    month: 12
+    year: 2022
+  - summary: New Year's Day (substitute)
+    day: 2
+    month: 1
+    year: 2023
+  - summary: Martin Luther King Jr. Day
+    day: 16
+    month: 1
+    year: 2023
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2023
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2023
+  - summary: Thanksgiving Day
+    day: 23
+    month: 11
+    year: 2023
+  - summary: Memorial Day
+    day: 27
+    month: 5
+    year: 2024
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2024
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2024
+  - summary: Thanksgiving Day
+    day: 28
+    month: 11
+    year: 2024
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2024
+  - summary: Inauguration Day (regional holiday)
+    day: 20
+    month: 1
+    year: 2025
+  - summary: Martin Luther King Jr. Day
+    day: 20
+    month: 1
+    year: 2025
+  - summary: Memorial Day
+    day: 26
+    month: 5
+    year: 2025
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2025
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2025
+  - summary: Thanksgiving Day
+    day: 27
+    month: 11
+    year: 2025
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2026
+  - summary: Independence Day (substitute)
+    day: 3
+    month: 7
+    year: 2026
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2027
+  - summary: Memorial Day
+    day: 31
+    month: 5
+    year: 2027
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2027
+  - summary: Labor Day
+    day: 4
+    month: 9
+    year: 2028
+  - summary: Veterans Day (substitute)
+    day: 10
+    month: 11
+    year: 2028
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2028
+  - summary: Thanksgiving Day
+    day: 23
+    month: 11
+    year: 2028
+  - summary: Memorial Day
+    day: 28
+    month: 5
+    year: 2029
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2029
+  - summary: Labor Day
+    day: 3
+    month: 9
+    year: 2029
+  - summary: Veterans Day (substitute)
+    day: 12
+    month: 11
+    year: 2029
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2029
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2021
+  - summary: Inauguration Day (regional holiday)
+    day: 20
+    month: 1
+    year: 2021
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2021
+  - summary: Memorial Day
+    day: 30
+    month: 5
+    year: 2022
+  - summary: Juneteenth (substitute)
+    day: 20
+    month: 6
+    year: 2022
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2022
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2023
+  - summary: Labor Day
+    day: 4
+    month: 9
+    year: 2023
+  - summary: Veterans Day (substitute)
+    day: 10
+    month: 11
+    year: 2023
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2023
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2024
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2024
+  - summary: Labor Day
+    day: 2
+    month: 9
+    year: 2024
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2025
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2025
+  - summary: Labor Day
+    day: 1
+    month: 9
+    year: 2025
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2025
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2026
+  - summary: Martin Luther King Jr. Day
+    day: 19
+    month: 1
+    year: 2026
+  - summary: Memorial Day
+    day: 25
+    month: 5
+    year: 2026
+  - summary: Labor Day
+    day: 7
+    month: 9
+    year: 2026
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2026
+  - summary: Thanksgiving Day
+    day: 26
+    month: 11
+    year: 2026
+  - summary: Juneteenth (substitute)
+    day: 18
+    month: 6
+    year: 2027
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2027
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2027
+  - summary: Independence Day (substitute)
+    day: 5
+    month: 7
+    year: 2027
+  - summary: Labor Day
+    day: 6
+    month: 9
+    year: 2027
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2027
+  - summary: New Year's Day (substitute)
+    day: 31
+    month: 12
+    year: 2027
+  - summary: Martin Luther King Jr. Day
+    day: 17
+    month: 1
+    year: 2028
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2029
+  - summary: Martin Luther King Jr. Day
+    day: 15
+    month: 1
+    year: 2029
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2029
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2029
+  - summary: Thanksgiving Day
+    day: 22
+    month: 11
+    year: 2029
+  - summary: Memorial Day
+    day: 31
+    month: 5
+    year: 2021
+  - summary: Juneteenth (substitute)
+    day: 18
+    month: 6
+    year: 2021
+  - summary: Independence Day (substitute)
+    day: 5
+    month: 7
+    year: 2021
+  - summary: Labor Day
+    day: 6
+    month: 9
+    year: 2021
+  - summary: Thanksgiving Day
+    day: 25
+    month: 11
+    year: 2021
+  - summary: New Year's Day (substitute)
+    day: 31
+    month: 12
+    year: 2021
+  - summary: Labor Day
+    day: 5
+    month: 9
+    year: 2022
+  - summary: Thanksgiving Day
+    day: 24
+    month: 11
+    year: 2022
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2023
+  - summary: Memorial Day
+    day: 29
+    month: 5
+    year: 2023
+  - summary: Martin Luther King Jr. Day
+    day: 15
+    month: 1
+    year: 2024
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2026
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2026
+  - summary: Martin Luther King Jr. Day
+    day: 18
+    month: 1
+    year: 2027
+  - summary: Thanksgiving Day
+    day: 25
+    month: 11
+    year: 2027
+  - summary: Christmas Day (substitute)
+    day: 24
+    month: 12
+    year: 2027
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2028
+  - summary: Memorial Day
+    day: 29
+    month: 5
+    year: 2028
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2028
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2028
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2028
+  - summary: Inauguration Day (regional holiday)
+    day: 20
+    month: 1
+    year: 2029
+  - summary: Columbus Day
+    day: 11
+    month: 10
+    year: 2021
+  - summary: Columbus Day
+    day: 10
+    month: 10
+    year: 2022
+  - summary: Columbus Day
+    day: 9
+    month: 10
+    year: 2023
+  - summary: Columbus Day
+    day: 14
+    month: 10
+    year: 2024
+  - summary: Columbus Day
+    day: 13
+    month: 10
+    year: 2025
+  - summary: Columbus Day
+    day: 12
+    month: 10
+    year: 2026
+  - summary: Columbus Day
+    day: 11
+    month: 10
+    year: 2027
+  - summary: Columbus Day
+    day: 9
+    month: 10
+    year: 2028
+  - summary: Columbus Day
+    day: 8
+    month: 10
+    year: 2029
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2030
+  - summary: Martin Luther King Jr. Day
+    day: 21
+    month: 1
+    year: 2030
+  - summary: Memorial Day
+    day: 27
+    month: 5
+    year: 2030
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2030
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2030
+  - summary: Labor Day
+    day: 2
+    month: 9
+    year: 2030
+  - summary: Columbus Day
+    day: 14
+    month: 10
+    year: 2030
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2030
+  - summary: Thanksgiving Day
+    day: 28
+    month: 11
+    year: 2030
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2030
+  - summary: National Day of Mourning for Jimmy Carter
+    day: 9
+    month: 1
+    year: 2025
+  - summary: Christmas Eve
+    day: 24
+    month: 12
+    year: 2024
+  - summary: New Year's Day
+    day: 1
+    month: 1
+    year: 2031
+  - summary: Martin Luther King Jr. Day
+    day: 20
+    month: 1
+    year: 2031
+  - summary: Memorial Day
+    day: 26
+    month: 5
+    year: 2031
+  - summary: Juneteenth
+    day: 19
+    month: 6
+    year: 2031
+  - summary: Independence Day
+    day: 4
+    month: 7
+    year: 2031
+  - summary: Labor Day
+    day: 1
+    month: 9
+    year: 2031
+  - summary: Columbus Day
+    day: 13
+    month: 10
+    year: 2031
+  - summary: Veterans Day
+    day: 11
+    month: 11
+    year: 2031
+  - summary: Thanksgiving Day
+    day: 27
+    month: 11
+    year: 2031
+  - summary: Christmas Day
+    day: 25
+    month: 12
+    year: 2031
+  - summary: Christmas Eve
+    day: 24
+    month: 12
+    year: 2025
+  - summary: Day After Christmas Day
+    day: 26
+    month: 12
+    year: 2025
+  - summary: "Presidents\u2019 Day"
+    day: 15
+    month: 2
+    year: 2021
+  - summary: "Presidents\u2019 Day"
+    day: 21
+    month: 2
+    year: 2022
+  - summary: "Presidents\u2019 Day"
+    day: 20
+    month: 2
+    year: 2023
+  - summary: "Presidents\u2019 Day"
+    day: 19
+    month: 2
+    year: 2024
+  - summary: "Presidents\u2019 Day"
+    day: 17
+    month: 2
+    year: 2025
+  - summary: "Presidents\u2019 Day"
+    day: 16
+    month: 2
+    year: 2026
+  - summary: "Presidents\u2019 Day"
+    day: 15
+    month: 2
+    year: 2027
+  - summary: "Presidents\u2019 Day"
+    day: 21
+    month: 2
+    year: 2028
+  - summary: "Presidents\u2019 Day"
+    day: 19
+    month: 2
+    year: 2029
+  - summary: "Presidents\u2019 Day"
+    day: 18
+    month: 2
+    year: 2030
+  - summary: "Presidents\u2019 Day"
+    day: 17
+    month: 2
+    year: 2031

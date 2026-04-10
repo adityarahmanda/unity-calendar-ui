@@ -1,0 +1,619 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa2c7811ba914afea35c75d75782da55, type: 3}
+  m_Name: IndonesianHolidayDatabase
+  m_EditorClassIdentifier: LZY.Calendar::LZY.Calendar.Holiday
+  googleClientId: 
+  googleClientSecret: 
+  selectedHolidayCalendarId: 100
+  holidayCalendarId: id.indonesian.official#holiday@group.v.calendar.google.com
+  holidayDataList:
+  - summary: Isra Mikraj Nabi Muhammad
+    day: 11
+    month: 3
+    year: 2021
+  - summary: Cuti Bersama Idul Fitri
+    day: 12
+    month: 5
+    year: 2021
+  - summary: Kenaikan Isa Al Masih
+    day: 13
+    month: 5
+    year: 2021
+  - summary: Hari Idul Fitri
+    day: 14
+    month: 5
+    year: 2021
+  - summary: Cuti Bersama Idul Fitri
+    day: 17
+    month: 5
+    year: 2021
+  - summary: Hari Proklamasi Kemerdekaan R.I.
+    day: 17
+    month: 8
+    year: 2021
+  - summary: Maulid Nabi Muhammad
+    day: 19
+    month: 10
+    year: 2021
+  - summary: Hari Raya Natal
+    day: 25
+    month: 12
+    year: 2021
+  - summary: Tahun Baru Imlek
+    day: 1
+    month: 2
+    year: 2022
+  - summary: Isra Mikraj Nabi Muhammad
+    day: 28
+    month: 2
+    year: 2022
+  - summary: Wafat Isa Almasih
+    day: 15
+    month: 4
+    year: 2022
+  - summary: Cuti Bersama Idul Fitri
+    day: 29
+    month: 4
+    year: 2022
+  - summary: Kenaikan Isa Al Masih
+    day: 26
+    month: 5
+    year: 2022
+  - summary: Maulid Nabi Muhammad
+    day: 8
+    month: 10
+    year: 2022
+  - summary: Hari Tahun Baru
+    day: 1
+    month: 1
+    year: 2023
+  - summary: Hari Suci Nyepi (Tahun Baru Saka)
+    day: 22
+    month: 3
+    year: 2023
+  - summary: Cuti Bersama Idul Fitri
+    day: 20
+    month: 4
+    year: 2023
+  - summary: Hari Idul Fitri
+    day: 22
+    month: 4
+    year: 2023
+  - summary: Hari Buruh Internasional / Pekerja
+    day: 1
+    month: 5
+    year: 2023
+  - summary: Kenaikan Isa Al Masih
+    day: 18
+    month: 5
+    year: 2023
+  - summary: Hari Proklamasi Kemerdekaan R.I.
+    day: 17
+    month: 8
+    year: 2023
+  - summary: Maulid Nabi Muhammad
+    day: 28
+    month: 9
+    year: 2023
+  - summary: Cuti Bersama Natal (Hari Tinju)
+    day: 26
+    month: 12
+    year: 2023
+  - summary: Hari Suci Nyepi (Tahun Baru Saka)
+    day: 11
+    month: 3
+    year: 2024
+  - summary: Cuti Bersama Hari Suci Nyepi (Tahun Baru Saka)
+    day: 12
+    month: 3
+    year: 2024
+  - summary: Wafat Isa Almasih
+    day: 29
+    month: 3
+    year: 2024
+  - summary: Hari Idul Fitri
+    day: 11
+    month: 4
+    year: 2024
+  - summary: Cuti Bersama Idul Fitri
+    day: 15
+    month: 4
+    year: 2024
+  - summary: Hari Raya Waisak
+    day: 23
+    month: 5
+    year: 2024
+  - summary: Hari Lahir Pancasila
+    day: 1
+    month: 6
+    year: 2024
+  - summary: Satu Muharam / Tahun Baru Hijriah
+    day: 7
+    month: 7
+    year: 2024
+  - summary: Hari Lahir Pancasila
+    day: 1
+    month: 6
+    year: 2025
+  - summary: Hari Tahun Baru
+    day: 1
+    month: 1
+    year: 2021
+  - summary: Tahun Baru Imlek
+    day: 12
+    month: 2
+    year: 2021
+  - summary: Satu Muharam / Tahun Baru Hijriah
+    day: 11
+    month: 8
+    year: 2021
+  - summary: Hari Tahun Baru
+    day: 1
+    month: 1
+    year: 2022
+  - summary: Hari Buruh Internasional / Pekerja
+    day: 1
+    month: 5
+    year: 2022
+  - summary: Hari Idul Fitri
+    day: 2
+    month: 5
+    year: 2022
+  - summary: Hari Idul Fitri
+    day: 3
+    month: 5
+    year: 2022
+  - summary: Cuti Bersama Idul Fitri
+    day: 4
+    month: 5
+    year: 2022
+  - summary: Hari Lahir Pancasila
+    day: 1
+    month: 6
+    year: 2022
+  - summary: Idul Adha (Lebaran Haji)
+    day: 10
+    month: 7
+    year: 2022
+  - summary: Satu Muharam / Tahun Baru Hijriah
+    day: 30
+    month: 7
+    year: 2022
+  - summary: Hari Proklamasi Kemerdekaan R.I.
+    day: 17
+    month: 8
+    year: 2022
+  - summary: Isra Mikraj Nabi Muhammad
+    day: 18
+    month: 2
+    year: 2023
+  - summary: Cuti Bersama Hari Suci Nyepi (Tahun Baru Saka)
+    day: 23
+    month: 3
+    year: 2023
+  - summary: Hari Idul Fitri
+    day: 23
+    month: 4
+    year: 2023
+  - summary: Cuti Bersama Idul Fitri
+    day: 24
+    month: 4
+    year: 2023
+  - summary: Hari Lahir Pancasila
+    day: 1
+    month: 6
+    year: 2023
+  - summary: Hari Pemilihan
+    day: 14
+    month: 2
+    year: 2024
+  - summary: Hari Paskah
+    day: 31
+    month: 3
+    year: 2024
+  - summary: Cuti Bersama Idul Fitri
+    day: 9
+    month: 4
+    year: 2024
+  - summary: Kenaikan Isa Al Masih
+    day: 9
+    month: 5
+    year: 2024
+  - summary: Cuti Bersama Kenaikan Isa Al Masih
+    day: 10
+    month: 5
+    year: 2024
+  - summary: Idul Adha (Lebaran Haji)
+    day: 17
+    month: 6
+    year: 2024
+  - summary: Idul Adha (Lebaran Haji)
+    day: 18
+    month: 6
+    year: 2024
+  - summary: Hari Proklamasi Kemerdekaan R.I.
+    day: 17
+    month: 8
+    year: 2024
+  - summary: Hari Raya Natal
+    day: 25
+    month: 12
+    year: 2024
+  - summary: Hari Tahun Baru
+    day: 1
+    month: 1
+    year: 2025
+  - summary: Wafat Isa Almasih
+    day: 18
+    month: 4
+    year: 2025
+  - summary: Cuti Bersama
+    day: 12
+    month: 3
+    year: 2021
+  - summary: Hari Suci Nyepi (Tahun Baru Saka)
+    day: 14
+    month: 3
+    year: 2021
+  - summary: Wafat Isa Almasih
+    day: 2
+    month: 4
+    year: 2021
+  - summary: Hari Buruh Internasional / Pekerja
+    day: 1
+    month: 5
+    year: 2021
+  - summary: Hari Idul Fitri
+    day: 13
+    month: 5
+    year: 2021
+  - summary: Hari Raya Waisak
+    day: 26
+    month: 5
+    year: 2021
+  - summary: Hari Lahir Pancasila
+    day: 1
+    month: 6
+    year: 2021
+  - summary: Idul Adha (Lebaran Haji)
+    day: 20
+    month: 7
+    year: 2021
+  - summary: Maulid Nabi Muhammad
+    day: 20
+    month: 10
+    year: 2021
+  - summary: Cuti Bersama Natal (Hari Tinju)
+    day: 27
+    month: 12
+    year: 2021
+  - summary: Hari Suci Nyepi (Tahun Baru Saka)
+    day: 3
+    month: 3
+    year: 2022
+  - summary: Hari Raya Waisak
+    day: 16
+    month: 5
+    year: 2022
+  - summary: Tahun Baru Imlek
+    day: 22
+    month: 1
+    year: 2023
+  - summary: Wafat Isa Almasih
+    day: 7
+    month: 4
+    year: 2023
+  - summary: Cuti Bersama Idul Fitri
+    day: 19
+    month: 4
+    year: 2023
+  - summary: Cuti Bersama Idul Fitri
+    day: 21
+    month: 4
+    year: 2023
+  - summary: Hari Raya Waisak
+    day: 4
+    month: 6
+    year: 2023
+  - summary: Idul Adha (Lebaran Haji)
+    day: 29
+    month: 6
+    year: 2023
+  - summary: Satu Muharam / Tahun Baru Hijriah
+    day: 19
+    month: 7
+    year: 2023
+  - summary: Hari Raya Natal
+    day: 25
+    month: 12
+    year: 2023
+  - summary: Isra Mikraj Nabi Muhammad
+    day: 8
+    month: 2
+    year: 2024
+  - summary: Tahun Baru Imlek
+    day: 10
+    month: 2
+    year: 2024
+  - summary: Cuti Bersama Idul Fitri
+    day: 8
+    month: 4
+    year: 2024
+  - summary: Hari Idul Fitri
+    day: 10
+    month: 4
+    year: 2024
+  - summary: Cuti Bersama Idul Fitri
+    day: 12
+    month: 4
+    year: 2024
+  - summary: Hari Buruh Internasional / Pekerja
+    day: 1
+    month: 5
+    year: 2024
+  - summary: Cuti Bersama Waisak
+    day: 24
+    month: 5
+    year: 2024
+  - summary: Cuti Bersama Natal (Hari Tinju)
+    day: 26
+    month: 12
+    year: 2024
+  - summary: Kenaikan Isa Al Masih
+    day: 29
+    month: 5
+    year: 2025
+  - summary: Hari Proklamasi Kemerdekaan R.I.
+    day: 17
+    month: 8
+    year: 2025
+  - summary: Hari Raya Natal
+    day: 25
+    month: 12
+    year: 2025
+  - summary: Hari Raya Natal
+    day: 25
+    month: 12
+    year: 2022
+  - summary: Cuti Bersama Waisak
+    day: 2
+    month: 6
+    year: 2023
+  - summary: Hari Tahun Baru
+    day: 1
+    month: 1
+    year: 2024
+  - summary: Tahun Baru Imlek
+    day: 29
+    month: 1
+    year: 2025
+  - summary: Hari Buruh Internasional / Pekerja
+    day: 1
+    month: 5
+    year: 2025
+  - summary: Cuti Bersama Tahun Baru Imlek
+    day: 23
+    month: 1
+    year: 2023
+  - summary: Cuti Bersama Tahun Baru Imlek
+    day: 9
+    month: 2
+    year: 2024
+  - summary: Maulid Nabi Muhammad
+    day: 16
+    month: 9
+    year: 2024
+  - summary: Cuti Bersama Idul Fitri
+    day: 18
+    month: 5
+    year: 2021
+  - summary: Cuti Bersama Idul Fitri
+    day: 19
+    month: 5
+    year: 2021
+  - summary: Cuti Bersama Idul Fitri
+    day: 5
+    month: 5
+    year: 2022
+  - summary: Cuti Bersama Idul Fitri
+    day: 6
+    month: 5
+    year: 2022
+  - summary: Cuti Bersama Natal (Hari Tinju)
+    day: 26
+    month: 12
+    year: 2022
+  - summary: Cuti Bersama Idul Fitri
+    day: 25
+    month: 4
+    year: 2023
+  - summary: Cuti Bersama Tahun Baru Imlek
+    day: 28
+    month: 1
+    year: 2025
+  - summary: Cuti Bersama Hari Suci Nyepi (Tahun Baru Saka)
+    day: 28
+    month: 3
+    year: 2025
+  - summary: Hari Suci Nyepi (Tahun Baru Saka)
+    day: 29
+    month: 3
+    year: 2025
+  - summary: Cuti Bersama Idul Fitri
+    day: 2
+    month: 4
+    year: 2025
+  - summary: Cuti Bersama Idul Fitri
+    day: 3
+    month: 4
+    year: 2025
+  - summary: Cuti Bersama Idul Fitri
+    day: 4
+    month: 4
+    year: 2025
+  - summary: Cuti Bersama Idul Fitri
+    day: 7
+    month: 4
+    year: 2025
+  - summary: Hari Paskah
+    day: 20
+    month: 4
+    year: 2025
+  - summary: Hari Raya Waisak
+    day: 12
+    month: 5
+    year: 2025
+  - summary: Cuti Bersama Waisak
+    day: 13
+    month: 5
+    year: 2025
+  - summary: Cuti Bersama Kenaikan Isa Al Masih
+    day: 30
+    month: 5
+    year: 2025
+  - summary: Idul Adha (Lebaran Haji)
+    day: 9
+    month: 6
+    year: 2025
+  - summary: Cuti Bersama Natal (Hari Tinju)
+    day: 26
+    month: 12
+    year: 2025
+  - summary: Isra Mikraj Nabi Muhammad
+    day: 27
+    month: 1
+    year: 2025
+  - summary: Hari Idul Fitri
+    day: 31
+    month: 3
+    year: 2025
+  - summary: Hari Idul Fitri
+    day: 1
+    month: 4
+    year: 2025
+  - summary: Idul Adha (Lebaran Haji)
+    day: 6
+    month: 6
+    year: 2025
+  - summary: Satu Muharam / Tahun Baru Hijriah
+    day: 27
+    month: 6
+    year: 2025
+  - summary: Hari Proklamasi Kemerdekaan R.I. observed
+    day: 18
+    month: 8
+    year: 2025
+  - summary: Maulid Nabi Muhammad
+    day: 5
+    month: 9
+    year: 2025
+  - summary: Hari Tahun Baru
+    day: 1
+    month: 1
+    year: 2026
+  - summary: Tahun Baru Imlek
+    day: 17
+    month: 2
+    year: 2026
+  - summary: Wafat Isa Almasih
+    day: 3
+    month: 4
+    year: 2026
+  - summary: Hari Buruh Internasional / Pekerja
+    day: 1
+    month: 5
+    year: 2026
+  - summary: Kenaikan Isa Al Masih
+    day: 14
+    month: 5
+    year: 2026
+  - summary: Hari Raya Waisak (belum pasti)
+    day: 31
+    month: 5
+    year: 2026
+  - summary: Hari Lahir Pancasila
+    day: 1
+    month: 6
+    year: 2026
+  - summary: Hari Proklamasi Kemerdekaan R.I.
+    day: 17
+    month: 8
+    year: 2026
+  - summary: Hari Raya Natal
+    day: 25
+    month: 12
+    year: 2026
+  - summary: Cuti Bersama Tahun Baru Imlek
+    day: 16
+    month: 2
+    year: 2026
+  - summary: Cuti Bersama Hari Suci Nyepi (Tahun Baru Saka)
+    day: 18
+    month: 3
+    year: 2026
+  - summary: Hari Suci Nyepi (Tahun Baru Saka)
+    day: 19
+    month: 3
+    year: 2026
+  - summary: Cuti Bersama Idul Fitri
+    day: 20
+    month: 3
+    year: 2026
+  - summary: Cuti Bersama Idul Fitri
+    day: 23
+    month: 3
+    year: 2026
+  - summary: Cuti Bersama Idul Fitri
+    day: 24
+    month: 3
+    year: 2026
+  - summary: Hari Paskah
+    day: 5
+    month: 4
+    year: 2026
+  - summary: Cuti Bersama Kenaikan Isa Al Masih
+    day: 15
+    month: 5
+    year: 2026
+  - summary: Idul Adha (Lebaran Haji) (belum pasti)
+    day: 27
+    month: 5
+    year: 2026
+  - summary: Idul Adha (Lebaran Haji)
+    day: 28
+    month: 5
+    year: 2026
+  - summary: Satu Muharam / Tahun Baru Hijriah (belum pasti)
+    day: 16
+    month: 6
+    year: 2026
+  - summary: Maulid Nabi Muhammad (belum pasti)
+    day: 25
+    month: 8
+    year: 2026
+  - summary: Cuti Bersama Natal (Malam Natal)
+    day: 24
+    month: 12
+    year: 2026
+  - summary: Isra Mikraj Nabi Muhammad
+    day: 16
+    month: 1
+    year: 2026
+  - summary: Hari Idul Fitri
+    day: 21
+    month: 3
+    year: 2026
+  - summary: Hari Idul Fitri
+    day: 22
+    month: 3
+    year: 2026

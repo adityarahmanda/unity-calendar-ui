@@ -1,0 +1,21 @@
+{
+    "name": "CalendarUI",
+    "rootNamespace": "CalendarUI",
+    "references": [
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Google.Apis.Auth.dll",
+        "Google.Apis.Calendar.v3.dll",
+        "Google.Apis.Core.dll",
+        "Google.Apis.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
