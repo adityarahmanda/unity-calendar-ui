@@ -1,11 +1,29 @@
 {
   "name": "com.adityarahmanda.calendar-ui",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Aditya Rahmanda",
-    "email": "adityarahmanda.workspace@gmail.com"
+    "email": "adityarahmanda.workspace@gmail.com",
+    "url": "https://adityarahmanda.github.io"
   },
   "documentationUrl": "https://github.com/adityarahmanda/unity-calendar-ui",
+  "changelogUrl": "https://github.com/adityarahmanda/unity-calendar-ui/commits/master",
+  "licensesUrl": "https://github.com/adityarahmanda/unity-calendar-ui/blob/master/LICENSE",
   "displayName": "Calendar UI",
-  "description": "A lightweight, customizable Unity calendar UI for displaying and managing dates, with Google Calendar holiday integration."
+  "description": "A lightweight, customizable Unity calendar UI for displaying and managing dates, with Google Calendar holiday integration.",
+  "keywords": [
+    "calendar",
+    "google-calendar",
+    "gui",
+    "ui",
+    "tool",
+    "utility"
+  ],
+  "samples": [
+    {
+      "displayName": "Calendar UI Sample",
+      "description": "An example scene demonstrating the use of the Calendar UI package.",
+      "path": "Samples"
+    }
+  ]
 }

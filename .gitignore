@@ -75,3 +75,7 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 Assets/GoogleCalendarCredentials/Google.Apis.Auth.OAuth2.Responses.TokenResponse-user
 Assets/GoogleCalendarCredentials/Google.Apis.Auth.OAuth2.Responses.TokenResponse-user.meta
+
+# Package samples
+!/[Pp]ackages/com.adityarahmanda.calendar-ui/Samples/*.unitypackage
+!/[Pp]ackages/com.adityarahmanda.calendar-ui/Samples/*.unitypackage.meta
