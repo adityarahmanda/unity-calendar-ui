@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace CalendarUI
 {
-    [CreateAssetMenu(fileName = "HolidayDatabase", menuName = "LZY/Calendar/Holiday Database", order = 1)]
+    [CreateAssetMenu(fileName = "HolidayDatabase", menuName = "Calendar UI/Holiday Database", order = 1)]
     public class HolidayDatabase : ScriptableObject
     {
         [SerializeField] private string googleClientId;
