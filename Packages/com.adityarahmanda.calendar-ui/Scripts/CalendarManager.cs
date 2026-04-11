@@ -13,7 +13,7 @@ namespace CalendarUI
         [SerializeField] private HolidayDatabase holidayDatabase;
 
         [Header("UI References")]
-        [SerializeField] private DayOfWeekUI[] dayOfWeekUis;
+        [SerializeField] private BaseDayOfWeekUI[] dayOfWeekUis;
         [SerializeField] private BaseDateUI[] dateUis;
         [SerializeField] private HolidayUI holidayUi;
         [SerializeField] private Button prevMonthButton;
@@ -87,7 +87,7 @@ namespace CalendarUI
 
             for (int i = 0; i < 7; i++) // 7 columns (days)
             {
-                if (i < 0 || i >= dateUis.Length)
+                if (i < 0 || i >= dayOfWeekUis.Length)
                 {
                     Debug.Log($"Day Of Week Index {i} is out of range. Make sure the dayOfWeekUis array has enough elements to cover all days of the week.");
                     continue;

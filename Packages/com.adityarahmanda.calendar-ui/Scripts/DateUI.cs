@@ -10,7 +10,6 @@ namespace CalendarUI
         [SerializeField] private GameObject currentDateIndicator;
         [SerializeField] private Color dateDefaultColor = Color.black;
         [SerializeField] private Color dateDayOffColor = Color.red;
-        [SerializeField] private Image backgroundImage;
         [SerializeField] private Button button;
         public override Button Button => button;
         
@@ -26,27 +25,20 @@ namespace CalendarUI
             _date = date;
             _calendarDayMode = calendarDayMode;
             dateText.text = date.Day.ToString();
-            
+            ColorUtility.TryParseHtmlString("#dfdfdf", out var disabledDateColor);
+
             if (_calendarDayMode == CalendarDayMode.Disabled)
             {
-                backgroundImage.color = Color.gray;
+                dateText.color = disabledDateColor;
                 button.interactable = false;
                 currentDateIndicator.SetActive(false);
             }
-            else if (_calendarDayMode == CalendarDayMode.Current)
-            {
-                backgroundImage.color = Color.white;
-                button.interactable = true;
-                currentDateIndicator.SetActive(true);
-            }
             else
             {
-                gameObject.GetComponent<Image>().color = Color.white;
-                gameObject.GetComponent<Button>().interactable = true;
-                currentDateIndicator.SetActive(false);
+                dateText.color = isDayOff ? dateDayOffColor : dateDefaultColor;
+                button.interactable = true;
+                currentDateIndicator.SetActive(_calendarDayMode == CalendarDayMode.Current);
             }
-            
-            dateText.color = isDayOff ? dateDayOffColor : dateDefaultColor;
         }
     }
 }
