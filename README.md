@@ -1,6 +1,36 @@
 
 # Calendar UI (Unity Package)
 
+## Summary
+A lightweight, customizable Unity calendar UI for displaying and managing dates, with Google Calendar holiday integration.
+
+![Calendar UI Preview](Documentation~/calendar-ui-sample.webp)
+
+## Features
+- Calendar Display - Shows year, month, day and holiday infomation views for date navigation.
+
+- Current Date Indicator - Marks the current date for quick reference.
+
+- Clickable Days - Each day can trigger custom functions or events.
+
+- UI Customization - The appearance can be adjusted to fit your project.
+
+- Holiday Database - Supports importing public holiday data from Google Calendar.
+
+## Holiday Database
+
+This package includes two holiday database ScriptableObjects by default:
+
+- US Public Holidays
+
+- Indonesian Public Holidays
+
+The data was last retrieved in 2026. To keep the holiday data up to date, you can connect the package to Google Calendar using your own Google OAuth credentials. A setup tutorial is available in the Inspector.
+
+You can also create your own Holiday Database via: `Create → Calendar UI → Holiday Database`
+
+![Google Calendar Integration Preview](Documentation~/google-calendar-integration.webp)
+
 ## Installation
 
 ### Install via Clone
