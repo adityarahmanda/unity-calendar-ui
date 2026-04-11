@@ -1,5 +1,6 @@
-
 # Calendar UI (Unity Package)
+
+[![openupm](https://img.shields.io/npm/v/com.adityarahmanda.calendar-ui?label=openupm&registry_uri=https://package.openupm.com)](https://openupm.com/packages/com.adityarahmanda.calendar-ui/)
 
 ## Summary
 A lightweight, customizable Unity calendar UI for displaying and managing dates, with Google Calendar holiday integration.
