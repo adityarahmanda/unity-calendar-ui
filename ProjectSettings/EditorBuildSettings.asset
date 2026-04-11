@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Packages/com.adityarahmanda.calendar-ui/Scenes/CalendarSample.unity
+    path: Assets/Calendar UI Samples/CalendarSample.unity
     guid: eb41c0b51e744f24d9f017ac7b5923ba
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
