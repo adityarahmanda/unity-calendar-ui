@@ -1,10 +1,10 @@
 {
   "name": "com.adityarahmanda.calendar-ui",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "author": {
     "name": "Aditya Rahmanda",
-    "email": "adityarahmanda.workspace@gmail.com",
-    "url": "https://adityarahmanda.github.io"
+    "url": "https://adityarahmanda.github.io",
+    "email": "adityarahmanda.workspace@gmail.com"
   },
   "documentationUrl": "https://github.com/adityarahmanda/unity-calendar-ui",
   "changelogUrl": "https://github.com/adityarahmanda/unity-calendar-ui/commits/master",
